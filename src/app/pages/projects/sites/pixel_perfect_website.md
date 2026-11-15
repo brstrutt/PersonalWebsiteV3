@@ -9,9 +9,9 @@ tags:
 - Frontend
 ---
 
-## Background
+## A Pixel Perfect website?
 
-I'm getting a little tired of how this website looks. It needs an UPGRADE. With PIXEL ART!
+I as getting a little tired of how this website looks. Before I had the bright idea to build a 2.5 D renderer from scratch I investigated creating a pixel perfect website.
 
 Unfortunately pixel art looks best when all pixels are the same size, and crisp. And I've heard that getting crisp pixels in a browser can sometimes be...challenging.
 
@@ -23,7 +23,28 @@ I've created [https://brstrutt.github.io/PixelArtPlayground/](https://brstrutt.g
 
 If I'm lucky I'll remember to update this document whenever I try a new experiment.
 
+It currently looks like this:
+![pixel perfect website screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
+
+To prove that the entire site is pixel perfect here is a screenshot with a pixel perfect grid overlayed across the entire screen:
+![pixel perfect website screenshot with a pixel perfect grid](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot_with_grid.png)
+
+
 ## Experiments
+
+### Index
+
+A list of the features on this website is as follows:
+- Pixel perfect text with a pixel art font
+- Pixel perfect responsive layout
+- 100% CSS pixel art gifs
+- Pixel perfect buttons
+- Pixel perfect scrolling
+- Page-space and Screen-space pixel art grids (for checking that all pixels properly align with each other)
+- Show/hide the grids using 100% css
+
+The following sections go into detail on some of these features (not all features have been written up).
+
 
 ### Pixel perfect text
 
@@ -220,4 +241,6 @@ The resulting css is an example css class you can just drop into a page to see a
 }
 ```
 
+It currently looks like this:
+![pixel perfect website screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
 Use this by simply adding `<div class='bellsprout'></div>` to the HTML.

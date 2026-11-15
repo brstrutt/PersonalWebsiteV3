@@ -8,10 +8,11 @@ tags:
 - reveal.js
 ---
 
-## Why?
+## How to embed a presentation in a Hugo website
 
 I suddenly find myself needing a way to do a presentation. But I'm on linux, and don't want to mess about with libre office vs powerpoint.
-But I have this website. Surely there's an easy way to just...host the presentation on the site? Then I don't need to distribute a disgusting open-office alternative to a .ppx.
+
+But I have a Hugo website. Surely there's an easy way to just...host the presentation on the site? Then I don't need to distribute a disgusting open-office alternative to a .ppx.
 
 But how to do this?
 
