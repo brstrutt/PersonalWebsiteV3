@@ -28,10 +28,10 @@ pub fn world_display(
 
             // Render the correct image for the current state
             match state.get() {
-                WorldDisplayState::SplashScreen => {
+                WorldDisplayState::ClickToStart => {
                     render_texture_on_canvas(element, ENVIRONMENT_SPLASHSCREEN_CLICK_TO_START.bytes)
                 }
-                WorldDisplayState::Loading => {
+                WorldDisplayState::ProcessingTextures => {
                     render_texture_on_canvas(element, ENVIRONMENT_SPLASHSCREEN_PROCESSING.bytes)
                 }
                 _ => {}
@@ -44,14 +44,14 @@ pub fn world_display(
             node_ref=node_ref
             class="world_display"
             on:click=move |click_event: MouseEvent| {
-                if state.get() == WorldDisplayState::SplashScreen {
+                if state.get() == WorldDisplayState::ClickToStart {
                     request_pointer_lock(click_event.into());
-                    set_state.set(WorldDisplayState::Loading)
+                    set_state.set(WorldDisplayState::InitialisingWasmfenbein3d)
                 }
             }
         />
         {move || {
-            if state.get() == WorldDisplayState::Loading {
+            if state.get() == WorldDisplayState::ProcessingTextures {
                 Some(
                     view! {
                         <progress

@@ -24,28 +24,37 @@ use crate::app::{components::game_ui::world_display::controls, utils::LoggerWith
 
 #[derive(Copy, Clone, PartialEq)]
 enum WorldDisplayState {
-    SplashScreen,
-    Loading,
+    ProcessingTextures,
+    ClickToStart,
+    InitialisingWasmfenbein3d,
     Wasmfenbein3dLoaded,
 }
 
 #[component]
 pub fn game_ui() -> impl IntoView {
     let world_display_ref = NodeRef::<Canvas>::new();
-    let (world_display_state, set_world_display_state) = signal(WorldDisplayState::SplashScreen);
+    let (world_display_state, set_world_display_state) = signal(WorldDisplayState::ProcessingTextures);
 
     let texture_count = textures::TILING_TEXTURES.len() + textures::TEXTURES.len();
     let (loaded_textures, set_loaded_textures) = signal::<usize>(0);
     let textures = LocalResource::<TextureLibrary>::new(move || {
         textures::load_async_tracking_progress(set_loaded_textures)
     });
+    Effect::new(move |_| {
+        textures.with(|loaded_textures| {
+            if loaded_textures.is_some() && world_display_state.get() == WorldDisplayState::ProcessingTextures {
+                set_world_display_state.set(WorldDisplayState::ClickToStart);
+            }
+        })
+    });
+
 
     let navigate = use_navigate();
     let (game_state, set_game_state) = signal_local::<Option<Rc<RefCell<State>>>>(None);
     Effect::new(move |_| {
         if let Some(element) = world_display_ref.get() {
             textures.with(|loaded_textures| {
-                if let Some(textures) = loaded_textures && world_display_state.get() == WorldDisplayState::Loading{
+                if let Some(textures) = loaded_textures && world_display_state.get() == WorldDisplayState::InitialisingWasmfenbein3d{
                     let mut logger = LoggerWithDuration::new();
                     logger.log_time("Initialising wasmfenbein3d!");
 
