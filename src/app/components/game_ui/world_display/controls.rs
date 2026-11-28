@@ -6,7 +6,14 @@ use super::textures::{
     PAINTING_GUIDE_RIDGE_RACER_DS_UNLOCK_BURNING_NIGHTMARE, PAINTING_SITE_IS_WORCESTER_UNDERWATER,
     PAINTING_SITE_MOON, PAINTING_SITE_PIXEL_PERFECT_WEBSITE, PAINTING_SITE_ROLL_OF_THE_DIE,
 };
-use crate::app::pages;
+use crate::app::{
+    components::game_ui::world_display::textures::{
+        PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_HOUSE,
+        PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_KEYBOARD_CAT,
+        PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_WORMS,
+    },
+    pages,
+};
 use leptos::prelude::*;
 use leptos_router::NavigateOptions;
 
@@ -25,6 +32,12 @@ fn navigate_to(item_id: &str) -> Option<&'static str> {
     match item_id {
         val if val == PAINTINGS_PIXEL_ART_VERMINTIDE_TAPESTRY.id => {
             Some(pages::art::pixel_art::vermintide::PAGE_PATH)
+        }
+        val if val == PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_HOUSE.id
+            || val == PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_KEYBOARD_CAT.id
+            || val == PAINTINGS_PIXEL_ART_NOKIA_ART_JAM_3_WORMS.id =>
+        {
+            Some(pages::art::pixel_art::nokia_art_jam::PAGE_PATH)
         }
         val if val == PAINTING_GUIDE_RIDGE_RACER_DS_UNLOCK_BURNING_NIGHTMARE.id => {
             Some(pages::projects::guides::ridge_racer_ds_unlock_burning_nightmare::PAGE_PATH)
