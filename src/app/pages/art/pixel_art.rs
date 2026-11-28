@@ -2,7 +2,6 @@ use const_format::concatcp;
 use leptos::prelude::*;
 
 pub mod nokia_art_jam;
-pub mod other;
 pub mod vermintide;
 
 use leptos_router::{
@@ -19,7 +18,6 @@ pub fn Routes() -> impl MatchNestedRoutes + Clone {
         <ParentRoute path=URL_FRAGMENT view=Outlet>
             <nokia_art_jam::Routes />
             <vermintide::Routes />
-            <other::Routes />
         </ParentRoute>
     }
     .into_inner()
