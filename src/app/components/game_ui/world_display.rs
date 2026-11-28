@@ -54,11 +54,9 @@ pub fn world_display(
             if state.get() == WorldDisplayState::ProcessingTextures {
                 Some(
                     view! {
-                        <progress
-                            class="loading_world"
-                            max=textures_to_load
-                            value=textures_loaded
-                        />
+                        <div class="loading_world">
+                            <progress max=textures_to_load value=textures_loaded />
+                        </div>
                     },
                 )
             } else {

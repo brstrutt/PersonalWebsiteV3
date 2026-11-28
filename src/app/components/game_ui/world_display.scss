@@ -8,29 +8,36 @@
     image-rendering: pixelated;
 }
 
-progress.loading_world {
+.loading_world {
+
     position: absolute;
     z-index: 3;
     pointer-events: none;
     width: vars.$game_screen_width;
     height: calc(vars.$game_screen_pixel_size * 9); // Loading page text is 9 pixels high. Match this size
-    top: calc(vars.$game_screen_pixel_size * 14 * 2); // Loading page line height is 14 pixels high. Plce this on the third line by setting it's top to the bottom of the second line
+    top: calc(vars.$game_screen_pixel_size * 14 * 5); // Loading page line height is 14 pixels high. Plce this on the last line (the seventh) by setting its top to the bottom of the sixth line.
 
-    border: calc(vars.$game_screen_pixel_size * 2) solid #1b1f21;
+    // 2 pixel wide transparent border
+    border: calc(vars.$game_screen_pixel_size * 2) solid #00000000;
 
-    // Chrome customise the bar colour
-    &::-webkit-progress-bar {
-        background-color: #63ab3f;
-    }
+    progress {
+        width: 100%;
+        height: 100%;
 
-    &::-webkit-progress-value {
-        background-color: #c8d45d;
-    }
+        // Chrome customise the bar colour
+        &::-webkit-progress-bar {
+            background-color: #63ab3f;
+        }
 
-    // Firefox customise the bar colour
-    background: #63ab3f;
+        &::-webkit-progress-value {
+            background-color: #c8d45d;
+        }
 
-    &::-moz-progress-bar {
-        background-color: #c8d45d;
+        // Firefox customise the bar colour
+        background: #63ab3f;
+
+        &::-moz-progress-bar {
+            background-color: #c8d45d;
+        }
     }
 }
