@@ -7,7 +7,7 @@ tags:
 - Javascript
 ---
 
-## Moon phase website
+# Moon phase website
 
 This is a small website that shows a picture of the moon in its current phase.
 

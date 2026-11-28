@@ -8,7 +8,7 @@ tags:
 - Rust
 ---
 
-## IsWorcesterUnderwater.co.uk
+# IsWorcesterUnderwater.co.uk
 
 This is a small website showing the current river level of the River Severn in Worcester. It was lightly inspired by [isitchristmas.com](https://isitchristmas.com)
 

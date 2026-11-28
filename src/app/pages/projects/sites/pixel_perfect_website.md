@@ -9,7 +9,7 @@ tags:
 - Frontend
 ---
 
-## A Pixel Perfect website?
+# A Pixel Perfect website?
 
 I as getting a little tired of how this website looks. Before I had the bright idea to build a 2.5 D renderer from scratch I investigated creating a pixel perfect website.
 

@@ -14,7 +14,7 @@ tags:
 - Regex
 - Windows
 ---
-## Controlling Dark Souls with a Piano? But Why?
+# Controlling Dark Souls with a Piano? But Why?
 
 So i've had this midi piano keyboard for a while now but I don't use it all that much. This project was intended to give me an excuse to use the keyboard more, with the hope being that it could help make me better at hitting specific notes or maybe even CHORDS. It didn't quite pan out that way as I played for like half an hour and then gave up but it's the thought that counts!
 

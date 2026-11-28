@@ -11,7 +11,7 @@ tags:
 - PC
 ---
 
-## Safehouse Nightmare: A shallow dive
+# Safehouse Nightmare: A shallow dive
 
 So apparently completing everything in Payday 2 at Mayhem difficulty INCLUDES safehouse nightmare. Whose idea was that? Anyway here's a braindump of info about safehouse nightmare followed by some (probably trash tier) builds.
 If you don't want to read I can confirm that as of like Feb 2023 the turret cheese strat still works. If you want a cakewalk, do that.

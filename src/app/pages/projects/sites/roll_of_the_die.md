@@ -11,7 +11,7 @@ tags:
 - Video Games
 ---
 
-## Roll the Die
+# Roll the Die
 
 This is a game produced during GMTK Game Jam 2022 as an excuse to mess around with building web games using Rust.
 

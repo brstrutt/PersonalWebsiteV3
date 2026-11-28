@@ -12,7 +12,7 @@ tags:
 - Unlock
 ---
 
-## Ridge Racer DS: Burning Nightmare
+# Ridge Racer DS: Burning Nightmare
 
 I recently picked up Ridge Racer DS again to see if I could actually finish it this time. After playing most of the way through the game I hit the same roadblock I hit 15 years ago...Burning Nightmare.
 
