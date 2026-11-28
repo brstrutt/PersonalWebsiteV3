@@ -22,12 +22,16 @@
         flex: auto 1 auto;
         width: 100%;
 
-        @media (max-aspect-ratio: 120/80) {
+        @media (max-aspect-ratio: 2/1) {
             top: vars.$game_screen_height;
             height: calc(100dvh - vars.$game_screen_height);
         }
 
-        @media (min-aspect-ratio: 120/80) {
+        @media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 2/1) {
+            display: none;
+        }
+
+        @media (min-aspect-ratio: 1/1) {
             top: 0px;
             height: 100dvh;
         }
