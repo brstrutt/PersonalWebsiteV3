@@ -8,7 +8,7 @@ use crate::app::{
 
 pub mod controls;
 pub mod textures;
-use textures::{ENVIRONMENT_LOADING_SCREEN, ENVIRONMENT_SPLASH_SCREEN};
+use textures::{ENVIRONMENT_SPLASHSCREEN_CLICK_TO_START, ENVIRONMENT_SPLASHSCREEN_PROCESSING};
 
 #[component]
 pub fn world_display(
@@ -29,10 +29,10 @@ pub fn world_display(
             // Render the correct image for the current state
             match state.get() {
                 WorldDisplayState::SplashScreen => {
-                    render_texture_on_canvas(element, ENVIRONMENT_SPLASH_SCREEN.bytes)
+                    render_texture_on_canvas(element, ENVIRONMENT_SPLASHSCREEN_CLICK_TO_START.bytes)
                 }
                 WorldDisplayState::Loading => {
-                    render_texture_on_canvas(element, ENVIRONMENT_LOADING_SCREEN.bytes)
+                    render_texture_on_canvas(element, ENVIRONMENT_SPLASHSCREEN_PROCESSING.bytes)
                 }
                 _ => {}
             }

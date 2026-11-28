@@ -18,7 +18,7 @@ pub const ENVIRONMENT_WALL_BIG_DOORS: RawTexture =
     include_texture!("environment/", "wall_big_doors", ".bmp");
 pub const ENVIRONMENT_WALL_COAT_HOOKS: RawTexture =
     include_texture!("environment/", "wall_coat_hooks", ".bmp");
-pub const ENVIRONMENT_SPLASH_SCREEN: RawTexture =
+pub const ENVIRONMENT_SPLASHSCREEN_CLICK_TO_START: RawTexture =
     include_texture!("environment/", "splashscreen", ".bmp");
-pub const ENVIRONMENT_LOADING_SCREEN: RawTexture =
-    include_texture!("environment/", "loading", ".bmp");
+pub const ENVIRONMENT_SPLASHSCREEN_PROCESSING: RawTexture =
+    include_texture!("environment/", "splashscreen_processing", ".png");

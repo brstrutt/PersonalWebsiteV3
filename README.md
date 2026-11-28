@@ -36,3 +36,8 @@ Push your changes to the `main` branch. Github Actions will build the latest ver
 The live site can be seen [here](https://brstrutt.github.io/PersonalWebsiteV3/).
 Due to quirks in Leptos routing and Github Pages it will open on a 404 page initially. Navigating around the site works but if you refresh it'll redirect to a 404 page.
 These issues will solve themselves when I switch to using a custom URL instead of github pages default URL.
+
+
+## Attribution
+
+Text in splashscreen is written in the font ["Code" by Janos](https://online-fonts.com/fonts/code)
