@@ -4,24 +4,44 @@ main {
     width: 100%;
 
     .page_wrapper {
-        margin: 20px auto;
+        margin: 20px;
         padding: 20px;
         background-color: hsla(200, 15%, 30%, 0.95);
-        color: white;
-        width: fit-content;
-        max-width: 50dvw;
         border-radius: 2rem;
-
         pointer-events: auto;
 
-        view-transition-name: page_wrapper;
+        header {
+            display: flex;
+            justify-content: end;
 
-        img {
-            max-width: 100%;
+            .close_button {
+                width: 20px;
+                height: 20px;
+                border-radius: 2px;
+                background-color: hsla(120, 75%, 50%, 1.0);
+
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                cursor: pointer;
+            }
         }
 
-        a {
-            color: cornflowerblue;
+        article {
+            color: white;
+            width: fit-content;
+
+            view-transition-name: page_wrapper;
+
+            img {
+                display: block;
+                max-width: 100%;
+            }
+
+            a {
+                color: cornflowerblue;
+            }
         }
     }
 }
