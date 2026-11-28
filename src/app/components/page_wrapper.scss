@@ -3,6 +3,8 @@ main {
     justify-content: center;
     width: 100%;
 
+    view-transition-name: page_wrapper;
+
     .page_wrapper {
         margin: 20px;
         padding: 20px;
@@ -41,8 +43,6 @@ main {
         article {
             color: white;
             width: fit-content;
-
-            view-transition-name: page_wrapper;
 
             img {
                 display: block;
