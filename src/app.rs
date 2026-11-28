@@ -1,4 +1,4 @@
-use crate::app::components::{Footer, GameUi, Overlay};
+use crate::app::components::{GameUi, Overlay};
 use core::str;
 use leptos::prelude::*;
 use leptos_router::components::{Router, Routes};
@@ -18,7 +18,6 @@ pub fn App() -> impl IntoView {
                 <Routes fallback=|| "404 Not found!" transition=true>
                     <pages::Routes />
                 </Routes>
-                <Footer />
             </Overlay>
         </Router>
     }

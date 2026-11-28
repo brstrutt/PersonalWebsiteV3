@@ -1,7 +1,5 @@
 pub mod markdown_content;
 pub use markdown_content::MarkdownContent;
-pub mod footer;
-pub use footer::Footer;
 pub mod overlay;
 pub use overlay::Overlay;
 pub mod page_wrapper;
