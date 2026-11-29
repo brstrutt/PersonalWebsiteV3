@@ -11,8 +11,8 @@
     flex-direction: column;
 
     .game_screen {
-        display: flex;
-        justify-content: center;
+        padding-left: calc((100dvw - vars.$game_screen_width) / 2);
+        background-color: black;
     }
 
     .joycons {
