@@ -30,6 +30,10 @@
             .right-joycon {
                 width: 50dvw;
             }
+
+            .spacer {
+                width: 0px;
+            }
         }
 
         @media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 2/1) {
@@ -44,17 +48,8 @@
             .right-joycon {
                 width: calc((100dvw - vars.$game_screen_width) / 2);
             }
-        }
 
-
-        .spacer {
-            flex-basis: auto;
-
-            @media (max-aspect-ratio: 120/80) {
-                width: 0px;
-            }
-
-            @media (min-aspect-ratio: 120/80) {
+            .spacer {
                 width: vars.$game_screen_width;
             }
         }
