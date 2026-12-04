@@ -4,7 +4,7 @@ use leptos::{html::Canvas, prelude::*};
 
 mod world_display;
 use leptos_router::hooks::use_navigate;
-use wasmfenbein3d::{render::screen_buffer::ScreenBuffer, state::{State, textures::TextureLibrary, world}};
+use wasmfenbein3d::{render::screen_buffer::ScreenBuffer, state::{State, config::Config, textures::TextureLibrary, world}};
 use world_display::textures;
 use world_display::WorldDisplay;
 mod touchscreen_button;
@@ -65,12 +65,18 @@ pub fn game_ui() -> impl IntoView {
                     logger.log_time("Screen buffer created...");
 
                     // Setup the wasmfenbein3d state object
-                    let state = Rc::new(RefCell::new(State::setup(
+                    let config = Config {
+                        highlight_width: 3,
+                        ..Config::default()
+                    };
+                    let state = Rc::new(RefCell::new(State::setup_with_config(
                         screen_buffer,
                         world::World::load(
                             &textures,
                             include_str!("game_ui/world_display/world/data.json"),
+                            &config,
                         ),
+                        config,
                     )));
                     state.borrow_mut().input.pointer_locked = window()
                         .document()
