@@ -591,7 +591,7 @@ dependencies = [
 [[package]]
 name = "fenbein3d"
 version = "0.0.0"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#14af9d5148c5914a327b52d633616fa4a85ec038"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#d955ebe10cc67c730fd78f0fa006fdced1976250"
 dependencies = [
  "image",
  "serde",
@@ -2545,7 +2545,7 @@ dependencies = [
 [[package]]
 name = "wasmfenbein3d"
 version = "0.2.1"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#14af9d5148c5914a327b52d633616fa4a85ec038"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#d955ebe10cc67c730fd78f0fa006fdced1976250"
 dependencies = [
  "fenbein3d",
  "web-sys",
