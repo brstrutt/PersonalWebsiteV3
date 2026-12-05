@@ -121,12 +121,12 @@ pub async fn load_async_tracking_progress(set_progress: WriteSignal<usize>) -> T
 
     let mut textures = TextureLibrary::new();
     for raw_texture in &TILING_TEXTURES {
-        textures.insert_tiling_texture_tracking_progress(&raw_texture, async |_| { yield_to_browser().await }).await;
+        textures.insert_tiling_texture_tracking_progress(&raw_texture, async |pixel_index: usize| { if pixel_index % 15_000 == 0 { yield_to_browser().await; } }).await;
         *set_progress.write() += 1;
         yield_to_browser().await;
     }
     for raw_texture in &TEXTURES {
-        textures.insert_texture_tracking_progress(&raw_texture, async |_| { yield_to_browser().await }).await;
+        textures.insert_texture_tracking_progress(&raw_texture, async |pixel_index: usize| { if pixel_index % 15_000 == 0 { yield_to_browser().await; } }).await;
         *set_progress.write() += 1;
         yield_to_browser().await;
     }
