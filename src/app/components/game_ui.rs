@@ -67,6 +67,7 @@ pub fn game_ui() -> impl IntoView {
                     // Setup the wasmfenbein3d state object
                     let config = Config {
                         highlight_width: 3,
+                        camera_height_m: 1.5,
                         ..Config::default()
                     };
                     let state = Rc::new(RefCell::new(State::setup_with_config(
