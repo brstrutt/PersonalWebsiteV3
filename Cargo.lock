@@ -591,7 +591,7 @@ dependencies = [
 [[package]]
 name = "fenbein3d"
 version = "0.0.0"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#011fa27d9aee620b2ccc476bc3770acc46689bcf"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#bbfc55d7fe1209da06f09c69fc8cf0bb46ef0734"
 dependencies = [
  "image",
  "serde",
@@ -2271,9 +2271,9 @@ dependencies = [
 
 [[package]]
 name = "tokio"
-version = "1.54.2"
+version = "1.55.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312"
+checksum = "ecb21a858e7bdbe77dd1bc4a733743458aa1264d26f127ee7de297c57de2af1e"
 dependencies = [
  "pin-project-lite",
 ]
@@ -2545,7 +2545,7 @@ dependencies = [
 [[package]]
 name = "wasmfenbein3d"
 version = "0.3.1"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#011fa27d9aee620b2ccc476bc3770acc46689bcf"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#bbfc55d7fe1209da06f09c69fc8cf0bb46ef0734"
 dependencies = [
  "fenbein3d",
  "web-sys",
