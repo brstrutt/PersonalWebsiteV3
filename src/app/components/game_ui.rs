@@ -1,4 +1,4 @@
-use std::{cell::RefCell, rc::Rc};
+use std::{cell::RefCell, f64::consts::PI, rc::Rc};
 
 use leptos::{html::Canvas, prelude::*};
 
@@ -68,6 +68,7 @@ pub fn game_ui() -> impl IntoView {
                     let config = Config {
                         highlight_width: 3,
                         camera_height_m: 1.5,
+                        camera_horizontal_fov_radians: PI * (70.0 / 180.0),
                         ..Config::default()
                     };
                     let state = Rc::new(RefCell::new(State::setup_with_config(
