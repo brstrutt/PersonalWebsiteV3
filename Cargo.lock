@@ -42,7 +42,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1384d3fe1eecb464229fcf6eebb72306591c56bf27b373561489458a7c73027d"
 dependencies = [
  "futures",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "wasm-bindgen-futures",
 ]
 
@@ -162,7 +162,7 @@ dependencies = [
  "num-traits",
  "pastey",
  "rayon",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "v_frame",
  "y4m",
 ]
@@ -294,7 +294,7 @@ checksum = "a9dbbdc4b4d349732bc6690de10a9de952bd39ba6a065c586e26600b6b0b91f5"
 dependencies = [
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -591,7 +591,7 @@ dependencies = [
 [[package]]
 name = "fenbein3d"
 version = "0.0.0"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#7a85c1fae41eeab687d1e220e0bf976af284aeba"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#4facecad8d8098fd2cc35dd19775fdfaa7414fda"
 dependencies = [
  "image",
  "serde",
@@ -1101,7 +1101,7 @@ dependencies = [
  "server_fn",
  "slotmap",
  "tachys",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "throw_error",
  "typed-builder",
  "typed-builder-macro",
@@ -1120,7 +1120,7 @@ dependencies = [
  "config",
  "regex",
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "typed-builder",
 ]
 
@@ -1198,7 +1198,7 @@ dependencies = [
  "rustc_version",
  "send_wrapper",
  "tachys",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "url",
  "wasm-bindgen",
  "web-sys",
@@ -1465,7 +1465,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ed0423ff9973dea4d6bd075934fdda86ebb8c05bdf9d6b0507067d4a1226371d"
 dependencies = [
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -1640,9 +1640,9 @@ dependencies = [
 
 [[package]]
 name = "pxfm"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f"
+checksum = "ea015e6c901a4b227b5ac92585b059d1720fe90df351638af4557da4823a5aca"
 
 [[package]]
 name = "qoi"
@@ -1761,7 +1761,7 @@ dependencies = [
  "rand",
  "rand_chacha",
  "simd_helpers",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "v_frame",
  "wasm-bindgen",
 ]
@@ -1821,7 +1821,7 @@ dependencies = [
  "send_wrapper",
  "serde",
  "slotmap",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "web-sys",
 ]
 
@@ -1900,7 +1900,7 @@ dependencies = [
  "proc-macro2-diagnostics",
  "quote",
  "syn 3.0.10",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -1999,7 +1999,7 @@ checksum = "f3faaf9e727533a19351a43cc5a8de957372163c7d35cc48c90b75cdda13c352"
 dependencies = [
  "percent-encoding",
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
 ]
 
 [[package]]
@@ -2034,7 +2034,7 @@ dependencies = [
  "serde_json",
  "serde_qs",
  "server_fn_macro_default",
- "thiserror 2.0.21",
+ "thiserror 2.0.23",
  "throw_error",
  "url",
  "wasm-bindgen",
@@ -2207,11 +2207,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "9db61b622b9f55b89547fe01fd3aa62b9a706d134861ddb1756ee1ddab6749e2"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.23",
 ]
 
 [[package]]
@@ -2227,9 +2227,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "647b465dac7ed29b9fc76840e98499e8923b0a8f4c559590c8a5aead4a78422b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2396,9 +2396,9 @@ checksum = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
 
 [[package]]
 name = "uuid"
-version = "1.29.3"
+version = "1.30.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64"
+checksum = "22fba122fa19a06b197404c06a270ca3f71336b6be37e3caacbb1f8060bd844b"
 dependencies = [
  "getrandom 0.4.4",
  "js-sys",
@@ -2545,7 +2545,7 @@ dependencies = [
 [[package]]
 name = "wasmfenbein3d"
 version = "0.3.1"
-source = "git+https://github.com/brstrutt/wasmfenbein3d.git#7a85c1fae41eeab687d1e220e0bf976af284aeba"
+source = "git+https://github.com/brstrutt/wasmfenbein3d.git#4facecad8d8098fd2cc35dd19775fdfaa7414fda"
 dependencies = [
  "fenbein3d",
  "web-sys",
