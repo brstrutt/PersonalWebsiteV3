@@ -1,5 +1,5 @@
 use leptos::{html::Canvas, prelude::*};
-use web_sys::MouseEvent;
+use web_sys::PointerEvent;
 
 use crate::app::{
     components::game_ui::WorldDisplayState,
@@ -43,9 +43,11 @@ pub fn world_display(
         <canvas
             node_ref=node_ref
             class="world_display"
-            on:click=move |click_event: MouseEvent| {
+            on:pointerdown=move |click_event: PointerEvent| {
                 if state.get() == WorldDisplayState::ClickToStart {
-                    request_pointer_lock(click_event.into());
+                    if click_event.pointer_type() == "mouse" {
+                        request_pointer_lock(click_event.into());
+                    }
                     set_state.set(WorldDisplayState::InitialisingWasmfenbein3d)
                 }
             }
