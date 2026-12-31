@@ -1,10 +1,14 @@
+use std::{cell::RefCell, rc::Rc};
+
 use leptos::{html::Div, prelude::*};
 use leptos_use_draggable::{Position, UseDraggableOptions, use_draggable_with_options};
 use leptos_use_element_size::use_element_size;
-use wasmfenbein3d::primitives::point2d::Point2D;
+use wasmfenbein3d::{primitives::point2d::Point2D, state::State};
 
 #[component]
-pub fn joystick() -> impl IntoView {
+pub fn joystick(
+    game_state: ReadSignal<Option<Rc<RefCell<State>>>, LocalStorage>,
+) -> impl IntoView {
     let joystick = NodeRef::<Div>::new();
     let joystick_size = use_element_size(joystick);
     let joystick_border_thickness = 12.0;
@@ -50,6 +54,16 @@ pub fn joystick() -> impl IntoView {
                 set_joystick_offset(Position { x: 0.0, y: 0.0});
             }),
     );
+
+    Effect::new(move |_| {
+        if let Some(game_state) = game_state.get() {
+            let new_joystick_offset = dragged_position.get();
+            let mut state = game_state.borrow_mut();
+
+            state.input.camera_horizontal_rotation = new_joystick_offset.x as i32;
+            state.input.camera_vertical_rotation = -new_joystick_offset.y as i32;
+        }
+    });
 
 
     view! {
