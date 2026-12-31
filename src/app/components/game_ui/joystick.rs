@@ -44,14 +44,23 @@ pub fn joystick(
             .target_offset(move |_| (0.0, 0.0))
             .prevent_default(true)
             .on_start(move |args| {
-                set_joystick_offset(args.position);
-                true
+                if let Some(game_state) = game_state.get() {
+                    let mut state = game_state.borrow_mut();
+                    state.input.persist_camera_rotation = true;
+                    set_joystick_offset(args.position);
+                    return true;
+                }
+                false
             })
             .on_move(move |args| {
                 set_joystick_offset(args.position);
             })
             .on_end(move |_| {
-                set_joystick_offset(Position { x: 0.0, y: 0.0});
+                if let Some(game_state) = game_state.get() {
+                    let mut state = game_state.borrow_mut();
+                    state.input.persist_camera_rotation = false;
+                    set_joystick_offset(Position { x: 0.0, y: 0.0});
+                }
             }),
     );
 
