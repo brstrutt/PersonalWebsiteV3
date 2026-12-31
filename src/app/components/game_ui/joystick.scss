@@ -18,5 +18,7 @@
         border-style: solid;
         border-color: vars.$button-colour;
         border-radius: 50%;
+
+        touch-action: none;
     }
 }
