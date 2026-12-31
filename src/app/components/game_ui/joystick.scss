@@ -1,0 +1,22 @@
+@use './variables.scss' as vars;
+
+.joystick_wrapper {
+    position: relative;
+    width: 50%;
+    aspect-ratio: 1;
+
+    .joystick {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        width: 30%;
+        height: 30%;
+
+        background-color: vars.$button-active-colour;
+
+        border-style: solid;
+        border-color: vars.$button-colour;
+        border-radius: 50%;
+    }
+}

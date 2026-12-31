@@ -19,6 +19,8 @@ mod a_button;
 use a_button::AButton;
 mod camera_slider;
 use camera_slider::CameraSlider;
+mod joystick;
+use joystick::Joystick;
 
 use crate::app::{components::game_ui::world_display::controls, utils::LoggerWithDuration};
 
