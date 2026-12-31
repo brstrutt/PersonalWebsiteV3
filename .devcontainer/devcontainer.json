@@ -6,17 +6,22 @@
 	"postCreateCommand": ".devcontainer/postCreateCommand.sh",
 	"customizations": {
 		"vscode": {
-            "settings": {
-                "rust-analyzer.procMacro.ignored": {
+			"settings": {
+				"rust-analyzer.procMacro.ignored": {
 					"leptos_macro": [
 						"server"
 					]
 				},
-				"rust-analyzer.cargo.features": "all",  // Enable all features
+				"rust-analyzer.cargo.features": "all", // Enable all features
 				"editor.inlayHints.enabled": "offUnlessPressed",
 				"editor.formatOnSave": true,
-				"rust-analyzer.rustfmt.overrideCommand": ["leptosfmt", "--stdin", "--rustfmt"] // Use leptosfmt as default formatter
-            },
+				"rust-analyzer.rustfmt.overrideCommand": [
+					"leptosfmt",
+					"--stdin",
+					"--rustfmt"
+				], // Use leptosfmt as default formatter
+				"rust-analyzer.imports.prefix": "self" // Prefix imports with `super::` rather than `crate::` when appropriate
+			},
 			"extensions": [
 				"fill-labs.dependi"
 			]
