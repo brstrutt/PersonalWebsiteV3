@@ -1,7 +1,7 @@
 ---
 title: "Shopping List"
 date: 2023-08-13
-last-modified: 2026/12/31 11:52:33
+last-modified: 2027/01/01 13:05:59
 ---
 
 ## Books
