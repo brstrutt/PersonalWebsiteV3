@@ -1,7 +1,7 @@
 ---
 title: "Moon"
 date: 2026-10-25 09:42:01
-last-modified: 2026/10/25 09:42:01
+last-modified: 2027/01/01 13:11:39
 tags:
 - Worcester
 - River
@@ -18,4 +18,4 @@ It's a very rough estimate of whether or not Worcester is currently flooded.
 
 The site can be seen at [https://isworcesterunderwater.co.uk](https://isworcesterunderwater.co.uk)
 
-![IsWorcesterUNderwater.co.uk screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/is_worcester_underwater/screenshot.png)
+![IsWorcesterUNderwater.co.uk screenshot](/assets/images/pages/projects/sites/is_worcester_underwater/screenshot.png)

@@ -1,7 +1,7 @@
 ---
 title: "Moon"
 date: 2025-11-10 20:53:01
-last-modified: 2025/12/13 13:07:07
+last-modified: 2027/01/01 13:11:41
 tags:
 - Moon
 - Javascript
@@ -23,4 +23,4 @@ It also includes a slider that lets you change the moon phase that is currently 
 
 The site can be seen at [https://brstrutt.github.io/MoonPhase/](https://brstrutt.github.io/MoonPhase/)
 
-![moon phase website screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/moon/screenshot.png)
+![moon phase website screenshot](/assets/images/pages/projects/sites/moon/screenshot.png)

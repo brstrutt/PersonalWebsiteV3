@@ -1,7 +1,7 @@
 ---
 title: "Safehouse Nightmare"
 date: 2022-09-19
-last-modified: 2023/04/07
+last-modified: 2027/01/01 13:11:35
 tags:
 - Video Games
 - Payday 2
@@ -44,7 +44,7 @@ Upon starting the drill a selection of random effects will start. The possible e
 
 ### Map
 
-![Safehouse Nightmare Basement Map](/PersonalWebsiteV3/assets/images/pages/projects/guides/payday2_safehouse_nightmare/Map_Basement.jpg)
+![Safehouse Nightmare Basement Map](/assets/images/pages/projects/guides/payday2_safehouse_nightmare/Map_Basement.jpg)
 
 ### Other
 

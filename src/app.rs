@@ -1,5 +1,4 @@
 use crate::app::components::{GameUi, Overlay};
-use core::str;
 use leptos::prelude::*;
 use leptos_router::components::{Router, Routes};
 
@@ -7,12 +6,10 @@ mod components;
 mod pages;
 mod utils;
 
-const URL_SUFFIX: &str = "/PersonalWebsiteV3";
-
 #[component]
 pub fn App() -> impl IntoView {
     view! {
-        <Router base=URL_SUFFIX>
+        <Router>
             <GameUi />
             <Overlay>
                 <Routes fallback=|| "404 Not found!" transition=true>

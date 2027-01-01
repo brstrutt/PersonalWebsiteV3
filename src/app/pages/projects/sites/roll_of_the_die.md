@@ -1,7 +1,7 @@
 ---
 title: "Roll of the die"
 date: 2022-07-17
-last-modified: 2023/04/08
+last-modified: 2027/01/01 13:11:43
 tags:
 - Rust
 - WASM
@@ -25,4 +25,4 @@ The only other tool I really needed (other than the standard Rust toolchain) was
 
 I have to stop writing this now but if you hit up [The Repo](https://github.com/brstrutt/Roll-of-the-Die) you can see the source and there should be some basic build/run instructions if you want them.
 
-![Roll the Die game screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/roll_of_the_die/rool_of_the_die_screenshot.png)
+![Roll the Die game screenshot](/assets/images/pages/projects/sites/roll_of_the_die/rool_of_the_die_screenshot.png)

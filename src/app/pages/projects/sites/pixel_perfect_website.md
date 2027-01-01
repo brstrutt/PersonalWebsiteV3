@@ -1,7 +1,7 @@
 ---
 title: "Pixel Perfect Website"
 date: 2025-11-29 18:11:29
-last-modified: 2025/11/29 19:32:45
+last-modified: 2027/01/01 13:11:45
 tags:
 - Pixel Art
 - HTML
@@ -24,10 +24,10 @@ I've created [https://brstrutt.github.io/PixelArtPlayground/](https://brstrutt.g
 If I'm lucky I'll remember to update this document whenever I try a new experiment.
 
 It currently looks like this:
-![pixel perfect website screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
+![pixel perfect website screenshot](/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
 
 To prove that the entire site is pixel perfect here is a screenshot with a pixel perfect grid overlayed across the entire screen:
-![pixel perfect website screenshot with a pixel perfect grid](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot_with_grid.png)
+![pixel perfect website screenshot with a pixel perfect grid](/assets/images/pages/projects/sites/pixel_perfect_website/screenshot_with_grid.png)
 
 ## Experiments
 
@@ -241,5 +241,5 @@ The resulting css is an example css class you can just drop into a page to see a
 ```
 
 It currently looks like this:
-![pixel perfect website screenshot](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
+![pixel perfect website screenshot](/assets/images/pages/projects/sites/pixel_perfect_website/screenshot.png)
 Use this by simply adding `<div class='bellsprout'></div>` to the HTML.
