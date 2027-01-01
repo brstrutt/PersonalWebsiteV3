@@ -23,7 +23,9 @@
 				"rust-analyzer.imports.prefix": "self" // Prefix imports with `super::` rather than `crate::` when appropriate
 			},
 			"extensions": [
-				"fill-labs.dependi"
+				"fill-labs.dependi",
+				"DavidAnson.vscode-markdownlint",
+				"lpubsppop01.vscode-auto-timestamp"
 			]
 		}
 	}
