@@ -1,7 +1,7 @@
 ---
 title: "Unlock Burning Nightmare in Ridge Racer DS"
 date: 2023-10-08
-lastmod: 2023-10-13
+last-modified: 2023/10/13
 tags:
 - Video Games
 - Ridge Racer DS

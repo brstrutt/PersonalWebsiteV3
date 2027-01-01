@@ -1,7 +1,7 @@
 ---
 title: "Pixel Perfect Website"
 date: 2025-11-29 18:11:29
-lastmod: 2025-11-29 19:32:45
+last-modified: 2025/11/29 19:32:45
 tags:
 - Pixel Art
 - HTML
@@ -29,12 +29,12 @@ It currently looks like this:
 To prove that the entire site is pixel perfect here is a screenshot with a pixel perfect grid overlayed across the entire screen:
 ![pixel perfect website screenshot with a pixel perfect grid](/PersonalWebsiteV3/assets/images/pages/projects/sites/pixel_perfect_website/screenshot_with_grid.png)
 
-
 ## Experiments
 
 ### Index
 
 A list of the features on this website is as follows:
+
 - Pixel perfect text with a pixel art font
 - Pixel perfect responsive layout
 - 100% CSS pixel art gifs
@@ -44,7 +44,6 @@ A list of the features on this website is as follows:
 - Show/hide the grids using 100% css
 
 The following sections go into detail on some of these features (not all features have been written up).
-
 
 ### Pixel perfect text
 

@@ -1,7 +1,7 @@
 ---
 title: "Hunters Chicken"
 date: 2023-10-09T18:21:17Z
-lastmod: 2023-10-09T18:21:17Z
+last-modified: 2023/10/09T18:21:17Z
 tags:
 - Recipes
 ---

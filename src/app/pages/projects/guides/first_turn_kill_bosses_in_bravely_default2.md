@@ -1,7 +1,7 @@
 ---
 title: "First turn kill bosses in Bravely Default 2"
 date: 2021-03-24
-lastmod: 2021-03-25
+last-modified: 2021/03/25
 tags:
 - Video Games
 - Bravely Default 2

@@ -1,7 +1,7 @@
 ---
 title: "Brownies"
 date: 2023-10-09T18:18:19Z
-lastmod: 2023-10-09T18:18:19Z
+last-modified: 2023/10/09T18:18:19Z
 tags:
 - Recipes
 ---

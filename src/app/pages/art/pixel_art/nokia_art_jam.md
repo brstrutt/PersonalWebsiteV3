@@ -1,7 +1,7 @@
 ---
 title: "Shopping List"
 date: 2023-08-13
-lastmod: 2026-10-18 13:50:25
+last-modified: 2026/10/18 13:50:25
 ---
 
 # Nokia Art Jam 3
@@ -17,4 +17,3 @@ Here are the 3 pieces I ended up submitting:
 ![Pixel art of what the game "Worms: Open Warfare" might look like on a Nokia 3410](/PersonalWebsiteV3/assets/images/pages/art/pixel_art/nokia_art_jam/2_worms.png)
 
 ![Pixel art of what a "HOUSE: MD" videogame might look like on a Nokia 3410](/PersonalWebsiteV3/assets/images/pages/art/pixel_art/nokia_art_jam/3_house.png)
-

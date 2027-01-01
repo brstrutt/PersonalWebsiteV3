@@ -1,7 +1,7 @@
 ---
 title: "Control Dark Souls with a piano"
 date: 2020-07-08
-lastmod: 2021-03-08
+last-modified: 2021/03/08
 tags:
 - Video Games
 - Controller

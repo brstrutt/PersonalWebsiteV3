@@ -1,7 +1,7 @@
 ---
 title: "Embed a presentation in a hugo website"
 date: 2024-08-18
-lastmod: 2024-08-18
+last-modified: 2024/08/18
 tags:
 - hugo
 - presentation

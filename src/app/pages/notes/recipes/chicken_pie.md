@@ -1,7 +1,7 @@
 ---
 title: "Chicken Pie"
 date: 2023-10-09T18:21:17Z
-lastmod: 2026-05-02 17:47:02
+last-modified: 2026/05/02 17:47:02
 tags:
 - Recipes
 ---

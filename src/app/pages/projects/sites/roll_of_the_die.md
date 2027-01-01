@@ -1,7 +1,7 @@
 ---
 title: "Roll of the die"
 date: 2022-07-17
-lastmod: 2023-04-08
+last-modified: 2023/04/08
 tags:
 - Rust
 - WASM
