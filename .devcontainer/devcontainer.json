@@ -28,5 +28,9 @@
 				"lpubsppop01.vscode-auto-timestamp"
 			]
 		}
-	}
+	},
+	// Allow accessing the dev server from other devices on the same network
+	"appPort": [
+		"8080:8080"
+	]
 }
