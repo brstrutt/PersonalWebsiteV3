@@ -1194,10 +1194,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "leptos-use-core"
+version = "0.20.0"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+
+[[package]]
 name = "leptos-use-document"
 version = "0.20.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23c82780c382e9c4c7d94c5e09c75e57383c18fc41bbff50bf8275ac1a4ca80b"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "cfg-if",
  "js-sys",
@@ -1209,13 +1213,12 @@ dependencies = [
 [[package]]
 name = "leptos-use-draggable"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6a9796065483cf018bf2d05572b78daa7702230a415666e0d2c120275429df98"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "default-struct-builder",
  "leptos",
- "leptos-use-core",
- "leptos-use-element",
+ "leptos-use-core 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
+ "leptos-use-element 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
  "leptos-use-event-listener",
  "leptos-use-maybe-rw-signal",
  "leptos-use-window",
@@ -1233,12 +1236,29 @@ dependencies = [
  "default-struct-builder",
  "js-sys",
  "leptos",
- "leptos-use-supported",
+ "leptos-use-supported 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "send_wrapper",
- "sendwrap-fn",
+ "sendwrap-fn 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
  "time",
  "wasm-bindgen",
- "wasm-js-macros",
+ "wasm-js-macros 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
+ "web-sys",
+]
+
+[[package]]
+name = "leptos-use-element"
+version = "0.20.0"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "cfg-if",
+ "default-struct-builder",
+ "js-sys",
+ "leptos",
+ "leptos-use-supported 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
+ "send_wrapper",
+ "sendwrap-fn 0.20.1 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
+ "wasm-bindgen",
+ "wasm-js-macros 0.20.1 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
  "web-sys",
 ]
 
@@ -1251,10 +1271,10 @@ dependencies = [
  "cfg-if",
  "default-struct-builder",
  "leptos",
- "leptos-use-core",
- "leptos-use-element",
+ "leptos-use-core 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "leptos-use-element 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "leptos-use-resize-observer",
- "leptos-use-watch-with-options",
+ "leptos-use-watch-with-options 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
  "wasm-bindgen",
  "web-sys",
 ]
@@ -1262,16 +1282,15 @@ dependencies = [
 [[package]]
 name = "leptos-use-event-listener"
 version = "0.20.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b6f1c777465a9495e341d6fd0870d68f525dc2f936ad99488246f7482b079e00"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "cfg-if",
  "default-struct-builder",
  "leptos",
- "leptos-use-element",
- "leptos-use-watch-with-options",
+ "leptos-use-element 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
+ "leptos-use-watch-with-options 0.20.1 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
  "send_wrapper",
- "sendwrap-fn",
+ "sendwrap-fn 0.20.1 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
  "wasm-bindgen",
  "web-sys",
 ]
@@ -1285,16 +1304,28 @@ dependencies = [
  "cfg-if",
  "default-struct-builder",
  "leptos",
- "leptos-use-now",
+ "leptos-use-now 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "send_wrapper",
- "sendwrap-fn",
+ "sendwrap-fn 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
+name = "leptos-use-filters"
+version = "0.20.0"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "cfg-if",
+ "default-struct-builder",
+ "leptos",
+ "leptos-use-now 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
+ "send_wrapper",
+ "sendwrap-fn 0.20.1 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
 ]
 
 [[package]]
 name = "leptos-use-maybe-rw-signal"
 version = "0.20.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ff6f223108aa2e3339ecd3359c5375673eac3afde508739e163e79fb9e267499"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "leptos",
 ]
@@ -1311,6 +1342,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "leptos-use-now"
+version = "0.20.0"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "cfg-if",
+ "js-sys",
+]
+
+[[package]]
 name = "leptos-use-resize-observer"
 version = "0.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1320,12 +1360,12 @@ dependencies = [
  "default-struct-builder",
  "js-sys",
  "leptos",
- "leptos-use-element",
- "leptos-use-supported",
+ "leptos-use-element 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "leptos-use-supported 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "send_wrapper",
- "sendwrap-fn",
+ "sendwrap-fn 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
  "wasm-bindgen",
- "wasm-js-macros",
+ "wasm-js-macros 0.20.1 (registry+https://github.com/rust-lang/crates.io-index)",
  "web-sys",
 ]
 
@@ -1339,20 +1379,36 @@ dependencies = [
 ]
 
 [[package]]
+name = "leptos-use-supported"
+version = "0.20.0"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "leptos",
+]
+
+[[package]]
 name = "leptos-use-watch-with-options"
 version = "0.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "972c4e8abb142523c8ebb671843c8e2ca11aa7fbe73ea0e4d0e87ba05fdddadb"
 dependencies = [
  "leptos",
- "leptos-use-filters",
+ "leptos-use-filters 0.20.0 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
+name = "leptos-use-watch-with-options"
+version = "0.20.1"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "leptos",
+ "leptos-use-filters 0.20.0 (git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch)",
 ]
 
 [[package]]
 name = "leptos-use-window"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "94da1738bef13de034a10539d8e81ccb87b0c69063b940c07de8511e5d1a990e"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "cfg-if",
  "leptos",
@@ -2231,6 +2287,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "sendwrap-fn"
+version = "0.20.1"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
+dependencies = [
+ "send_wrapper",
+]
+
+[[package]]
 name = "serde"
 version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2821,6 +2885,16 @@ name = "wasm-js-macros"
 version = "0.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7f716bc76bc4b10334b4c17cfd4790e7464975e4ac1097aa3086fb7556371fa2"
+dependencies = [
+ "js-sys",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+]
+
+[[package]]
+name = "wasm-js-macros"
+version = "0.20.1"
+source = "git+https://github.com/brstrutt/leptos-use.git?branch=use_draggable_implement_multitouch#8a07377668bad8e351ae4f6fc70fc8a0f16aca63"
 dependencies = [
  "js-sys",
  "wasm-bindgen",
