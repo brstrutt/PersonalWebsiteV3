@@ -5,6 +5,9 @@ use leptos_use_draggable::{Position, UseDraggableOptions, use_draggable_with_opt
 use leptos_use_element_size::use_element_size;
 use wasmfenbein3d::{primitives::point2d::Point2D, state::State};
 
+const JOYSTICK_ACCELERATION_HORIZONTAL: f64 = 0.5;
+const JOYSTICK_ACCELERATION_VERTICAL: f64 = 0.2;
+
 #[component]
 pub fn joystick(
     game_state: ReadSignal<Option<Rc<RefCell<State>>>, LocalStorage>,
@@ -69,8 +72,8 @@ pub fn joystick(
             let new_joystick_offset = dragged_position.get();
             let mut state = game_state.borrow_mut();
 
-            state.input.camera_horizontal_rotation = new_joystick_offset.x as i32;
-            state.input.camera_vertical_rotation = -new_joystick_offset.y as i32;
+            state.input.camera_horizontal_rotation = (new_joystick_offset.x * JOYSTICK_ACCELERATION_HORIZONTAL) as i32;
+            state.input.camera_vertical_rotation = (-new_joystick_offset.y * JOYSTICK_ACCELERATION_VERTICAL) as i32;
         }
     });
 
